@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -11,13 +12,13 @@ pipeline {
 
         stage('Install Dependencies') {
             steps {
-                bat 'py -m pip install pytest'
+                bat '"C:\\Users\\Jahnavi Krishnan\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe" -m pip install pytest'
             }
         }
 
         stage('Unit Testing') {
             steps {
-                bat 'py -m pytest -v'
+                bat '"C:\\Users\\Jahnavi Krishnan\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe" -m pytest -v'
             }
         }
     }
